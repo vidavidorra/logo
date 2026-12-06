@@ -1,3 +1,9 @@
+## [2.0.16](https://github.com/vidavidorra/logo/compare/v2.0.15...v2.0.16) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** update dependency prettier to v3.10.2 ([ea87d9f](https://github.com/vidavidorra/logo/commit/ea87d9f68e46db29b019a310327fbe887b5f37b4))
+
 ## [2.0.15](https://github.com/vidavidorra/logo/compare/v2.0.14...v2.0.15) (2026-11-15)
 
 ### Bug Fixes
