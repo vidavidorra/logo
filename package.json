@@ -40,7 +40,7 @@
   "dependencies": {
     "@prettier/plugin-xml": "3.4.2",
     "prettier": "3.10.2",
-    "sharp": "0.35.1"
+    "sharp": "0.35.6"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
