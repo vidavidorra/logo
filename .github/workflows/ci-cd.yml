@@ -12,13 +12,13 @@ permissions:
   pull-requests: write
 jobs:
   lint-commit-messages:
-    uses: vidavidorra/.github/.github/workflows/lint-commit-messages.yml@5bcb0b10b5a4fb39a0fbe48fcadad13798a7e1dd # v8.1.31
+    uses: vidavidorra/.github/.github/workflows/lint-commit-messages.yml@e40d649652aa032f16c8807dc595e7ea25b7bc86 # v9.0.1
   lint:
-    uses: vidavidorra/.github/.github/workflows/node-lint.yml@5bcb0b10b5a4fb39a0fbe48fcadad13798a7e1dd # v8.1.31
+    uses: vidavidorra/.github/.github/workflows/node-lint.yml@e40d649652aa032f16c8807dc595e7ea25b7bc86 # v9.0.1
   build:
-    uses: vidavidorra/.github/.github/workflows/node-build.yml@5bcb0b10b5a4fb39a0fbe48fcadad13798a7e1dd # v8.1.31
+    uses: vidavidorra/.github/.github/workflows/node-build.yml@e40d649652aa032f16c8807dc595e7ea25b7bc86 # v9.0.1
   release:
-    uses: vidavidorra/.github/.github/workflows/release.yml@5bcb0b10b5a4fb39a0fbe48fcadad13798a7e1dd # v8.1.31
+    uses: vidavidorra/.github/.github/workflows/release.yml@e40d649652aa032f16c8807dc595e7ea25b7bc86 # v9.0.1
     needs:
       - lint-commit-messages
       - lint
